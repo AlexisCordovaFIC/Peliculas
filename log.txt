@@ -1,0 +1,13 @@
+26/4/2026, 8:42:34 p.m. - GET en /peliculas/ 
+26/4/2026, 8:44:42 p.m. - GET en /peliculas/?key=12345 
+26/4/2026, 8:57:10 p.m. - PUT en /peliculas/?key=12345 
+26/4/2026, 8:59:44 p.m. - POST en /peliculas/?key=12345 
+26/4/2026, 9:01:17 p.m. - POST en /peliculas/?key=12345 
+26/4/2026, 9:02:14 p.m. - POST en /peliculas/?key=12345 
+26/4/2026, 9:02:59 p.m. - POST en /peliculas/?key=12345 
+26/4/2026, 9:03:48 p.m. - GET en /peliculas/?key=12345 
+26/4/2026, 9:05:10 p.m. - GET en /peliculas/2/?key=12345 
+26/4/2026, 9:05:57 p.m. - DELETE en /peliculas/2/?key=12345 
+26/4/2026, 9:06:26 p.m. - GET en /peliculas/2/?key=12345 
+26/4/2026, 9:07:20 p.m. - PUT en /peliculas/3/?key=12345 
+26/4/2026, 9:07:46 p.m. - GET en /peliculas/?key=12345 
